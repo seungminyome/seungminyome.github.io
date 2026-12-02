@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "publications",
-          description: "Two manuscripts in preparation — proppant embedment mechanics (Acta Geotechnica) and hydroelastic wave dispersion (Journal of Fluids and Structures).",
+          description: "One manuscript under review (Geoenergy Science and Engineering), one completed and awaiting submission (International Journal of Rock Mechanics and Mining Sciences), and two in preparation or in progress.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -130,9 +130,9 @@ ninja.data = [{
           description: "CFD analysis of vortex–wave interaction and free-surface-induced asymmetry for a cylinder (KAIST)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_vortex_wave/";
-            },},{id: "projects-ship-structural-defect-detection-via-lstm-autoencoder",
-          title: 'Ship Structural Defect Detection via LSTM Autoencoder',
-          description: "Anomaly detection from vibration/acoustic sensor data, trained on healthy-condition data only (PNU + Samsung HI)",
+            },},{id: "projects-ship-structural-defect-detection-via-autoencoder",
+          title: 'Ship Structural Defect Detection via Autoencoder',
+          description: "Autoencoder-based anomaly detection for ultrasonic inspection of ship structures, trained on signals from sound structure only (Samsung HI)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_ship_defect/";
             },},{id: "projects-kcs-hull-resistance-and-wave-pattern-analysis",
@@ -158,6 +158,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/seungminyome", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0009-0001-7191-1245", "_blank");
         },
       },{
       id: 'light-theme',
