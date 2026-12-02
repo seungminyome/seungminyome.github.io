@@ -3,7 +3,7 @@ layout: page
 title: Gravity–Capillary Waves on an Elastic Film
 description: Dispersion relation for a 3-phase gas–solid–liquid interface under air-jet loading (KAIST)
 img: assets/img/research/elastic-film-waves.png
-importance: 2
+importance: 4
 category: research
 ---
 

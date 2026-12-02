@@ -3,7 +3,7 @@ layout: page
 title: Ship Structural Defect Detection via LSTM Autoencoder
 description: Anomaly detection from vibration/acoustic sensor data, trained on healthy-condition data only (PNU + Samsung HI)
 img: assets/img/research/lstm-anomaly.png
-importance: 5
+importance: 7
 category: research
 ---
 

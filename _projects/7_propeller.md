@@ -3,7 +3,7 @@ layout: page
 title: MAU Propeller Design for a Container Ship
 description: Full propeller design pipeline — Bp-δ chart, MOPTI optimization, KPA4 detailed design, tip unloading, KR strength evaluation (PNU, undergraduate)
 img: assets/img/research/propeller_fig2_openwater.svg
-importance: 7
+importance: 9
 category: research
 ---
 

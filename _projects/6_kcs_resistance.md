@@ -3,7 +3,7 @@ layout: page
 title: KCS Hull Resistance and Wave Pattern Analysis
 description: RANS CFD validation against the 2010 Gothenburg Workshop benchmark — 1.16% error in total resistance (PNU, undergraduate)
 img: assets/img/research/kcs-kelvin-wave.png
-importance: 6
+importance: 8
 category: research
 ---
 

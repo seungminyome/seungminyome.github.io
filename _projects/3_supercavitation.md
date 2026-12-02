@@ -3,7 +3,7 @@ layout: page
 title: 2D Ventilated Supercavitation Near a Free Surface
 description: Analytical cavity model with wake-theory correction for free-surface asymmetry (KAIST)
 img: assets/img/research/supercavitation.png
-importance: 3
+importance: 5
 category: research
 ---
 

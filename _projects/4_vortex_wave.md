@@ -3,7 +3,7 @@ layout: page
 title: Vortex–Wave Interaction Near a Free Surface
 description: CFD analysis of vortex–wave interaction and free-surface-induced asymmetry for a cylinder (KAIST)
 img: assets/img/research/vortex-wave.png
-importance: 4
+importance: 6
 category: research
 ---
 
