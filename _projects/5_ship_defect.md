@@ -3,7 +3,7 @@ layout: page
 title: Ship Structural Defect Detection via Autoencoder
 description: Autoencoder-based anomaly detection for ultrasonic inspection of ship structures, trained on signals from sound structure only (Samsung HI)
 img:
-importance: 7
+importance: 5
 category: research
 ---
 
