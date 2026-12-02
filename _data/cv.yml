@@ -79,15 +79,26 @@ cv:
 
     Publications:
       - title: "Does the bedding-perpendicular modulus predict the static Young’s modulus anisotropy of shale? A test of published power-law correlations on 78 sample pairs from 18 formations"
+        authors:
+          - "Seungmin Yome*†"
+          - "Yejin Yome*"
         publisher: "Under review at Geoenergy Science and Engineering (Elsevier)"
         summary: "Seungmin Yome\\*†, Yejin Yome\\*. \\*Equal contribution (co-first authors); †corresponding author."
       - title: "Maximum and residual proppant embedment in non-associated Mohr–Coulomb rock: dimensionless equations from finite-volume simulations, compared with Montney indentation tests"
+        authors:
+          - "Seungmin Yome"
+          - "Soheil Saraji"
         publisher: "Manuscript completed; to be submitted to International Journal of Rock Mechanics and Mining Sciences"
         summary: "Seungmin Yome, Soheil Saraji."
       - title: "Three-dimensional transition in the wake of a circular cylinder beneath a free surface"
+        authors:
+          - "Seungmin Yome"
         publisher: "Manuscript in preparation; to be submitted to Physics of Fluids"
         summary: "Seungmin Yome."
       - title: "Experimental validation of grain-scale proppant embedment under displacement-controlled indentation"
+        authors:
+          - "Seungmin Yome"
+          - "Soheil Saraji"
         publisher: "Research in progress"
         summary: "Seungmin Yome, Soheil Saraji. Extends the solver with a creep model and substantial modifications to the solids4Foam source; measured P–h loading curves are used to constrain the rock constitutive parameters and to test the model directly against experiment across proppant size and closure stress."
 
