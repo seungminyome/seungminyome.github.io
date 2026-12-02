@@ -84,7 +84,7 @@ I sit at the intersection:
 
 - **I understand the physics constraints.** I know which conservation laws must be enforced (mass, momentum, thermodynamic consistency) and which can be relaxed. This is the knowledge required to design a physics-regularized loss function that is not just a heuristic.
 
-- **I have already built an ML system on physical sensor data.** The LSTM autoencoder I built at Samsung Heavy Industries (99.49% test accuracy on ship vibration data) was not a toy project — it was a real industrial system trained on real sensor data with real constraints. I know how deep networks fail in practice.
+- **I have already built an ML system on physical sensor data.** The autoencoder I built at Samsung Heavy Industries for anomaly detection in ultrasonic inspection of ship structures was not a toy project; it was trained on real inspection signals from sound structure, and one of the anomalies it flagged turned out to be a weld fatigue crack. I know how deep networks fail in practice.
 
 - **I work at the scale where surrogate speed-up matters most.** Scaling from a single grain to a realistic proppant pack requires evaluating the grain-scale contact model O(10⁴) times per macro-scale conductivity estimate. No amount of clever numerics changes this — only a fast surrogate can make it tractable. The surrogate is not a shortcut; it is the _only path_ to the science I want to do.
 
