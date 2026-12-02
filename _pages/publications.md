@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Two manuscripts in preparation — proppant embedment mechanics (Acta Geotechnica) and hydroelastic wave dispersion (Journal of Fluids and Structures).
+description: One manuscript under review (Geoenergy Science and Engineering), one completed and awaiting submission (International Journal of Rock Mechanics and Mining Sciences), and two in preparation or in progress.
 nav: true
 nav_order: 3
 ---

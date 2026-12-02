@@ -7,100 +7,10 @@ cv:
   social_networks:
     - network: GitHub
       username: seungminyome
+    - network: ORCID
+      username: 0009-0001-7191-1245
 
   sections:
-    Research Experience:
-      - company: University of Wyoming
-        position: Graduate Research Assistant
-        location: Laramie, WY, USA
-        start_date: 2025
-        end_date: present
-        highlights:
-          - "Built an axisymmetric finite-volume model (OpenFOAM + solids4Foam) of a spherical proppant grain loaded into and unloaded from Mohr–Coulomb rock through penalty contact; unloading separates permanent embedment from elastic recovery. All rock inputs are published Montney siltstone measurements; nothing is fitted to indentation data"
-          - "Compared the model with published Brinell indentation (35 N) and with eight proppant-pack embedment tests predicted blind; the pack comparison shows a grain-size-dependent mismatch that neither mesh refinement nor dilation angle removes, reported as a model limit rather than tuned away"
-          - "Showed that residual depth converges slowly with mesh and traced its mesh sensitivity to the gap between friction and dilation angles; every condition now runs on a single fine mesh, with its remaining mesh error carried as an uncertainty (≈2,000 runs on UW’s MedicineBow cluster, Oct. 2026)"
-          - "Fitting dimensionless equations for both peak depth under load and residual depth after unloading, by leave-family-out cross-validation on a 551-condition design that balances the levels of every input, and mapping where each holds; froze predictions for new check conditions before seeing their results"
-          - "Pre-registered the test matrix and pass/fail checks (convergence, force balance) in Git before running, and automated the post-processing so every figure and statistic regenerates from the archived runs"
-          - "Trained in triaxial cell operation and DCI rock-compressibility (bulk modulus) testing"
-          - "Planned next: inverse models with prediction intervals to find which indentation measurement identifies the dilation angle; preparing the indentation experiments that will supply the data"
-          - "Designed and built a displacement-controlled micro-indentation rig for P–h curves on rock and metal (parametric CAD, 3D-printed fixtures, 1 mm tungsten-carbide ball) with a piezoelectric load cell and a laser Doppler vibrometer recorded through an NI DAQ in LabVIEW"
-
-      - company: KAIST — Graduate School of Mechanical Engineering
-        position: Research Intern (6-month full-time)
-        location: South Korea
-        start_date: 2024
-        end_date: 2025
-        highlights:
-          - "Advisor: Dr. Yeunwoo Cho"
-          - "Sole investigator on a government-funded study of air-jet-driven waves on a thin elastic film: derived the dispersion relation with film stiffness and tension and confirmed the Kelvin-wave transition on high-speed video"
-          - "Assembled a free-surface cavitation tank from parts and explained the upper-wall contraction of ventilated supercavities with a wake-theory term in a 2D model’s closure condition, closing most of the gap to the photos"
-          - "Simulated von Kármán vortex shedding near a free surface (ANSYS Fluent, VOF): the closer the surface, the lower the Strouhal number and the weaker the upper vortices"
-
-      - company: Pusan National University — Department of Naval Architecture & Ocean Engineering
-        position: Undergraduate Research Assistant
-        location: South Korea
-        start_date: 2022
-        end_date: 2024
-        highlights:
-          - "Validated RANS CFD of KCS hull resistance against the Gothenburg 2010 benchmark (STAR-CCM+): 1.2% error in total resistance; responsible for mesh refinement at the bow, stern and free surface and for post-processing"
-          - "PIV and hull-resistance tests, ITTC 1957/1978 propulsion design, and an ANSYS Fluent study of an airfoil appendage on hull attitude and resistance"
-          - "Started the vibration/acoustic anomaly-detection model (MATLAB, Python) finished at Samsung"
-
-    Industry Experience:
-      - company: Samsung Heavy Industries Laboratory
-        position: Mechanical Engineer Intern
-        location: South Korea
-        start_date: 2024
-        end_date: 2024
-        highlights:
-          - "Trained an LSTM autoencoder on healthy-condition vibration and acoustic data only (Green Nuri vessel program) so anomalies appear as reconstruction error; detected 621 of 622 test anomalies, one traced to a weld fatigue crack"
-
-      - company: Pusan National University
-        position: Capstone Design Project
-        location: South Korea
-        start_date: 2023
-        end_date: 2023
-        highlights:
-          - "Benchmarked engineering design tools for the shipbuilding industry (AVEVA Marine, TTM, VATIA, AutoCAD) across performance, integration, and usability criteria"
-          - "Proposed a cloud-based ML-integrated design platform (Google Cloud) balancing system scalability with market viability"
-
-    Publications:
-      - title: "Development of a dimensionless predictive equation for residual proppant embedment from finite-volume simulations of Montney siltstone"
-        authors:
-          - Seungmin Yome
-          - Soheil Saraji
-        journal: "in preparation"
-        date: "2026"
-
-    Skills:
-      - name: Simulation & CAE
-        level: Advanced
-        icon: fa-solid fa-computer
-        keywords: "solids4Foam, OpenFOAM, ANSYS Fluent, ABAQUS, STAR-CCM+, ParaView"
-        label: Simulation & CAE
-        details: "solids4Foam, OpenFOAM, ANSYS Fluent, ABAQUS, STAR-CCM+, ParaView"
-
-      - name: Programming
-        level: Advanced
-        icon: fa-solid fa-code
-        keywords: "Python, MATLAB, C++, LaTeX"
-        label: Programming
-        details: "Python, MATLAB, C++, LaTeX"
-
-      - name: Design & Engineering Tools
-        level: Intermediate
-        icon: fa-solid fa-drafting-compass
-        keywords: "AutoCAD, AVEVA Marine, TTM, VATIA, Google Cloud Platform"
-        label: Design & Engineering Tools
-        details: "AutoCAD, AVEVA Marine, TTM, VATIA, Google Cloud Platform"
-
-      - name: Laboratory
-        level: Intermediate
-        icon: fa-solid fa-flask
-        keywords: "Micro-indentation (rig built in-house), load cell, laser vibrometry, NI DAQ/LabVIEW, PIV, hull resistance testing; triaxial and DCI testing (trained)"
-        label: Laboratory
-        details: "Micro-indentation (rig built in-house), load cell, laser vibrometry, NI DAQ/LabVIEW, PIV, hull resistance testing; triaxial and DCI testing (trained)"
-
     Education:
       - institution: University of Wyoming
         location: Laramie, WY, USA
@@ -109,13 +19,10 @@ cv:
         studyType: M.S.
         start_date: 2025
         end_date: present
-        score: "3.8/4.0"
         highlights:
-          - "Advisor: Dr. Soheil Saraji (Department Head)"
-          - "Minor: Computer Science (in progress)"
+          - "Advisor: Dr. Soheil Saraji; Minor: Computer Science (in progress); expected spring 2027"
           - "Thesis: Numerical modeling of proppant-supported fracture systems — embedment, rock deformation, and single-phase fluid transport using solids4Foam"
-          - "Coursework: Rock Mechanics, Enhanced Oil Recovery, Geostatistics, Python for Engineers"
-          - "Current coursework (Fall 2026): ML for Computational Solid Mechanics, Practical Machine Learning"
+          - "Coursework includes Rock Mechanics, Geostatistics, ML for Computational Solid Mechanics, Practical Machine Learning"
 
       - institution: Pusan National University
         location: South Korea
@@ -123,86 +30,119 @@ cv:
         studyType: B.S.
         start_date: 2018
         end_date: 2024
-        score: "3.73/4.5"
         highlights:
-          - "Advisor: Dr. Inwon Lee"
-          - "Coursework: Solid Mechanics, Fluid Mechanics, Linear Algebra, Thermodynamics, Ocean Wave Mechanics, FEM, Offshore Structural Design, CFD"
+          - "Advisor: Dr. Inwon Lee; includes mandatory military service (Republic of Korea)"
+          - "Coursework includes Solid Mechanics, Fluid Mechanics, Ocean Wave Mechanics, FEM (ABAQUS), CFD (STAR-CCM+, ANSYS Fluent)"
 
-    Grants & Fellowships:
-      - name: "Graduate Research Assistant, University of Wyoming (fully funded)"
-        date: "2025–Present"
+    Research Experience:
+      - company: University of Wyoming — Department of Energy & Petroleum Engineering
+        position: Graduate Research Assistant
+        location: Laramie, WY, USA
+        start_date: 2025
+        end_date: present
         highlights:
-          - "University of Wyoming"
+          - "Built an axisymmetric finite-volume model (OpenFOAM + solids4Foam) of a spherical proppant grain loaded into and unloaded from Mohr–Coulomb rock, with strength and stiffness taken from published Montney siltstone triaxial data, an assumed dilation angle, and nothing fitted to indentation measurements"
+          - "From 551 simulations on UW’s MedicineBow cluster, used the 393 that met preset acceptance criteria to fit dimensionless equations for the depth under load and the residual depth after unloading, then compared them against published Brinell and instrumented-indentation tests"
+          - "Traced the mesh dependence of the residual depth to the missing length scale of the shear band in non-associated plasticity, added a nonlocal regularization to the solids4Foam plasticity source (C++), and measured the mesh dependence that remains"
+          - "Planned next: passing the embedment-deformed fracture geometry into a single-phase flow calculation; also trying a DEM coupling for the proppant pack"
 
-      - name: "Research Scholarship"
-        date: "2024"
+      - company: Korea Advanced Institute of Science and Technology (KAIST) — Graduate School of Mechanical Engineering
+        position: Full-time Research Assistant
+        location: South Korea
+        start_date: 2024
+        end_date: 2025
         highlights:
-          - "Korea Advanced Institute of Science and Technology"
+          - "Advisor: Dr. Yeunwoo Cho"
+          - "Worked with senior lab members on a government-funded study of gravity–capillary waves driven by an air jet over a thin elastic film on water, a gas–solid–liquid fluid–structure interaction problem"
+          - "Derived the dispersion relation for the gas–solid–liquid interface including film bending stiffness and tension, and identified the minimum phase speed marking the Kelvin-wave transition, confirmed by high-speed imaging"
+          - "Assembled a free-surface cavitation tank and explained the upper-wall contraction of ventilated supercavities with a wake term in a 2D model"
+          - "Simulated von Kármán vortex shedding near a free surface (ANSYS Fluent, VOF)"
 
-      - name: "Undergraduate Research Student Grants"
-        date: "2022–2024"
-        highlights:
-          - "Pusan National University"
-
-      - name: "Academic Excellence Scholarship"
-        date: "2022–2024"
-        highlights:
-          - "Pusan National University"
-
-      - name: "Foreign Language Special Lecture Consignment Program Scholarship"
-        date: "2021"
-        highlights:
-          - "Pusan National University"
-
-      - name: "Creative Human Resources Development Project Group Scholarship"
-        date: "2018"
-        highlights:
-          - "Pusan National University"
-
-    Selected Activities & Awards:
-      - name: "Invited to Samsung Heavy Industries Wind Propulsion Ship Forum (travel award)"
-        date: "July 2024"
-        highlights:
-          - "Samsung Heavy Industries"
-
-      - name: "Participating in 'Conceptual Design of Efficient Devices of a 25-tonne High-Speed Ship'"
-        date: "Jan. 2024"
-        highlights:
-          - "Korean Society of Shipbuilding and Marine Engineering / Coast Guard"
-
-      - name: "Invited to Hyundai Heavy Industries Eco-Friendly Smart Ship Forum (travel award)"
-        date: "Apr. 2023"
-        highlights:
-          - "Hyundai Heavy Industries"
-
-      - name: "TPC (Test Preparation Course) Certification — English Consignment Program"
-        date: "July 2021"
-        highlights:
-          - "Pusan National University"
-
-    Teaching & Tutoring:
-      - company: Private Tutoring (Educational Volunteering)
-        position: Mathematics Instructor
+      - company: Pusan National University — Department of Naval Architecture & Ocean Engineering
+        position: Undergraduate Research Assistant
         location: South Korea
         start_date: 2022
         end_date: 2024
         highlights:
-          - "Taught high-school mathematics as an educational volunteer for two years"
+          - "Validated RANS CFD of KCS hull resistance against the Gothenburg 2010 benchmark (STAR-CCM+); responsible for mesh refinement at the bow, stern and free surface"
+          - "Static stress analysis of internal hull stiffening structure (ABAQUS): checked mesh convergence, then located stress concentrations under the design load"
+          - "PIV and hull-resistance tests; ITTC 1957/1978 propulsion design"
 
-      - company: Private Tutoring
-        position: Physics & Chemistry Instructor — College Entrance Preparation
+    Industry Experience:
+      - company: Samsung Heavy Industries Laboratory
+        position: Mechanical Engineer Intern
         location: South Korea
-        start_date: 2023
+        start_date: 2024
         end_date: 2024
         highlights:
-          - "Taught physics and chemistry to ten high-school seniors preparing for the Korean college entrance exam (CSAT) over six months"
+          - "Autoencoder-based anomaly detection for ultrasonic inspection of ship structures (MATLAB, Python), trained on signals from sound structure only; one of the flagged anomalies turned out to be a weld fatigue crack"
+
+    Publications:
+      - title: "Does the bedding-perpendicular modulus predict the static Young’s modulus anisotropy of shale? A test of published power-law correlations on 78 sample pairs from 18 formations"
+        publisher: "Under review at Geoenergy Science and Engineering (Elsevier)"
+        summary: "Seungmin Yome\\*†, Yejin Yome\\*. \\*Equal contribution (co-first authors); †corresponding author."
+      - title: "Maximum and residual proppant embedment in non-associated Mohr–Coulomb rock: dimensionless equations from finite-volume simulations, compared with Montney indentation tests"
+        publisher: "Manuscript completed; to be submitted to International Journal of Rock Mechanics and Mining Sciences"
+        summary: "Seungmin Yome, Soheil Saraji."
+      - title: "Three-dimensional transition in the wake of a circular cylinder beneath a free surface"
+        publisher: "Manuscript in preparation; to be submitted to Physics of Fluids"
+        summary: "Seungmin Yome."
+      - title: "Experimental validation of grain-scale proppant embedment under displacement-controlled indentation"
+        publisher: "Research in progress"
+        summary: "Seungmin Yome, Soheil Saraji. Extends the solver with a creep model and substantial modifications to the solids4Foam source; measured P–h loading curves are used to constrain the rock constitutive parameters and to test the model directly against experiment across proppant size and closure stress."
+
+    Skills:
+      - name: Simulation & CAE
+        icon: fa-solid fa-computer
+        keywords: "solids4Foam, OpenFOAM, ANSYS Fluent, ABAQUS, STAR-CCM+, ParaView"
+        label: Simulation & CAE
+        details: "solids4Foam, OpenFOAM, ANSYS Fluent, ABAQUS, STAR-CCM+, ParaView"
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: "Python, C++, MATLAB, LaTeX"
+        label: Programming
+        details: "Python, C++, MATLAB, LaTeX"
+      - name: Computing & ML
+        icon: fa-solid fa-server
+        keywords: "HPC (UW ARCC MedicineBow; Slurm, MPI), Git/GitHub with CI, PyTorch"
+        label: Computing & ML
+        details: "HPC (UW ARCC MedicineBow; Slurm, MPI), Git/GitHub with CI, PyTorch"
+      - name: Design
+        icon: fa-solid fa-drafting-compass
+        keywords: "AutoCAD, parametric CAD and script-generated STL, 3D printing (FDM/SLA)"
+        label: Design
+        details: "AutoCAD, parametric CAD and script-generated STL, 3D printing (FDM/SLA)"
+      - name: Laboratory
+        icon: fa-solid fa-flask
+        keywords: "triaxial testing and rock compressibility, PIV, hull resistance testing, NI DAQ/LabVIEW"
+        label: Laboratory
+        details: "triaxial testing and rock compressibility, PIV, hull resistance testing, NI DAQ/LabVIEW"
+
+    Grants & Fellowships:
+      - name: "Graduate Research Assistantship (fully funded), University of Wyoming"
+        date: "2025–Present"
+      - name: "Research Scholarship, KAIST (government-funded FSI project)"
+        date: "2024"
+      - name: "Undergraduate Research Student Grants, Pusan National University"
+        date: "2022–2024"
+      - name: "Academic Excellence Scholarship, Pusan National University"
+        date: "2022–2024"
+
+    Selected Activities & Awards:
+      - name: "Invited Speaker, Korean Society of Shipbuilding and Marine Engineering / Coast Guard"
+        date: "Jan. 2024"
+        highlights:
+          - "Conceptual design of efficiency devices for a 25-tonne high-speed ship, with an airfoil appendage studied in ANSYS Fluent"
+      - name: "Invited to Samsung Heavy Industries Wind Propulsion Ship Forum (travel award)"
+        date: "July 2024"
+      - name: "Invited to Hyundai Heavy Industries Eco-Friendly Smart Ship Forum (travel award)"
+        date: "Apr. 2023"
 
     Languages:
       - name: Korean
         summary: "Native"
         label: Korean
         details: "Native"
-
       - name: English
         summary: "Fluent"
         label: English

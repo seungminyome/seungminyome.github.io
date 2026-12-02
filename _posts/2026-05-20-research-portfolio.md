@@ -106,7 +106,7 @@ toc:
 
 The question I have carried since undergraduate is a simple one: **how do solids and fluids talk to each other when neither stays simple?** Below are five projects where I chased that question — from ship hulls to silicone films to rock fractures. The scale changes every time. The structure of the problem does not.
 
-The descent across scales was not a pivot. It was a pursuit. At **Samsung Heavy Industries**, building a defect-detection autoencoder for large vessels, I encountered the central limitation of macroscale structural monitoring: the system could detect anomalies with high accuracy, but it had no vocabulary for why defects formed. The sensor signals were macroscale fingerprints of microscale events — fatigue cracks propagating at weld grain boundaries, contact-zone yielding under cyclic load. That gap between detectable symptom and invisible cause was not a data problem. It was a mechanics problem. Understanding failure required descending to the scale where failure originates.
+The descent across scales was not a pivot. It was a pursuit. At **Samsung Heavy Industries**, building an autoencoder for anomaly detection in ultrasonic inspection of ship structures, I encountered the central limitation of macroscale structural monitoring: the system could flag anomalies, but it had no vocabulary for why defects formed. The inspection signals were macroscale fingerprints of microscale events; one of the flagged anomalies turned out to be a weld fatigue crack. That gap between detectable symptom and invisible cause was not a data problem. It was a mechanics problem. Understanding failure required descending to the scale where failure originates.
 
 That observation set the trajectory: from hull-scale vortex dynamics → centimeter-scale cavity asymmetry → millimeter-scale wave–solid coupling → sub-millimeter grain contact mechanics. At each step, the dominant forces changed. The coupling did not.
 
@@ -126,8 +126,8 @@ That observation set the trajectory: from hull-scale vortex dynamics → centime
 
 <p style="font-size:0.88rem; color:#666; line-height:1.7; background:#f7f9fc; border-radius:4px; padding:16px;">
 <strong>Setup.</strong> An axisymmetric finite-volume model of a 1 mm ball pressed into, and then unloaded from, Montney siltstone with a Mohr–Coulomb elasto-plastic rock law. Measured rock properties come from published data; nothing is fitted to the indentation measurements.<br><br>
-<strong>Verification.</strong> Against published Brinell tests (22 samples, 35 N), peak depth on three finer meshes is 15.2–17.1 µm vs. 15.2 ± 2.4 µm measured, not yet converged. A Hertz elastic benchmark recovers only 79% of the load and is reported as an open check.<br><br>
-<strong>Result so far.</strong> A joint surrogate for peak and post-unloading depth reproduces the finite-volume data to 1.45% / 2.29% in nested cross-validation. It is a surrogate, not a validated law.
+<strong>Mesh dependence.</strong> The mesh dependence of the residual depth traces to the missing length scale of the shear band in non-associated plasticity. I added a nonlocal regularization to the solids4Foam plasticity source (C++) and measured the mesh dependence that remains.<br><br>
+<strong>Result so far.</strong> From 551 simulations on UW's MedicineBow cluster, the 393 that met preset acceptance criteria were used to fit dimensionless equations for the depth under load and the residual depth after unloading, which are compared against published Brinell and instrumented-indentation tests.
 </p>
 <p class="fig-caption">solids4Foam / OpenFOAM-2212 · published Montney siltstone properties (Zheng et al., 2020)</p>
 
@@ -281,29 +281,22 @@ This was the project where I first learned to read a flow field — not as isola
 ---
 
 <!-- ======================================================= -->
-<!-- CARD 5: Ship Defect Detection via LSTM ANN -->
+<!-- CARD 5: Ship Defect Detection via Autoencoder -->
 <!-- ======================================================= -->
 
 <div class="research-card">
-<div class="card-number">05 · PNU / SAMSUNG HEAVY INDUSTRIES · 2024</div>
-<div class="card-title">Ship Structural Defect Detection via LSTM Autoencoder</div>
-<div class="card-meta">Pusan National University + Samsung Heavy Industries R&D · MATLAB & Python</div>
+<div class="card-number">05 · SAMSUNG HEAVY INDUSTRIES · 2024</div>
+<div class="card-title">Ship Structural Defect Detection via Autoencoder</div>
+<div class="card-meta">Samsung Heavy Industries Laboratory · Mechanical Engineer Intern · MATLAB & Python</div>
 
 <div class="row">
-<div class="col-md-6">
-
-<img src="{{ '/assets/img/research/lstm-anomaly.png' | relative_url }}" alt="LSTM autoencoder reconstruction error and confusion matrix — 99.49% test accuracy">
-<p class="fig-caption">LSTM autoencoder results on vibration/acoustic sensor data. <em>Top:</em> Reconstruction error per observation — anomalies (orange ×) spike clearly above the healthy baseline. <em>Bottom:</em> Confusion matrix — 621 true anomalies detected, 1 missed, 8 false positives. Test accuracy: 99.49%.</p>
-
-</div>
-<div class="col-md-6">
+<div class="col-md-12">
 
 <div class="insight-block">
 <h5>Key Insight</h5>
 <ul>
-<li>LSTM autoencoder trained only on healthy data; anomaly = reconstruction error above threshold</li>
-<li>99.49% test accuracy on vibration + acoustic sensor data from the Green Nuri vessel program</li>
-<li>1 missed anomaly out of 621 — far below the threshold for structural health monitoring applications</li>
+<li>Autoencoder trained only on ultrasonic inspection signals from sound structure; anomaly = reconstruction error above threshold</li>
+<li>One of the flagged anomalies turned out to be a weld fatigue crack</li>
 <li>Architecture generalizes across defect types without requiring labeled anomaly examples during training</li>
 </ul>
 </div>
@@ -311,7 +304,7 @@ This was the project where I first learned to read a flow field — not as isola
 <div class="reflection-block">
 <h5>Research Reflection</h5>
 <p>
-The autoencoder reached 99.49% accuracy — but that number also revealed its own limitation. The model could tell you <em>that</em> something changed; it could not tell you <em>why</em> it changed or at what scale the change originated. A reconstruction-error spike corresponded to a fatigue crack at a grain boundary — a failure mode six orders of magnitude below the hull. That asymmetry between detectable symptom and invisible cause was the observation that redirected my research toward smaller scales. Data-driven methods are powerful exactly where physics-based models are intractable. But knowing when you are in that regime — and when you are not — requires understanding the physics well enough to recognize its limits.
+The autoencoder could flag anomalies, but that also revealed its own limitation. The model could tell you <em>that</em> something changed; it could not tell you <em>why</em> it changed or at what scale the change originated. One of the flagged anomalies turned out to be a weld fatigue crack, a failure that starts at a scale far below the hull. That asymmetry between detectable symptom and invisible cause was the observation that redirected my research toward smaller scales. Data-driven methods are powerful exactly where physics-based models are intractable. But knowing when you are in that regime — and when you are not — requires understanding the physics well enough to recognize its limits.
 </p>
 </div>
 

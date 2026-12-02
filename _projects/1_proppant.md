@@ -29,7 +29,8 @@ At the **University of Wyoming** (advised by Prof. Soheil Saraji), I am developi
 
 **Verification status:**
 
-- Residual depth converges slowly with mesh; every condition is being re-run on three mesh levels with Richardson extrapolation and uncertainty bands (≈750 runs, UW MedicineBow, Oct. 2026)
+- From 551 simulations on UW’s MedicineBow cluster, the 393 that met preset acceptance criteria were used to fit dimensionless equations for the depth under load and the residual depth after unloading, then compared against published Brinell and instrumented-indentation tests
+- The residual depth depends on the mesh; this was traced to the missing length scale of the shear band in non-associated plasticity, a nonlocal regularization was added to the solids4Foam plasticity source (C++), and the mesh dependence that remains was measured
 - The Hertz elastic benchmark passes with the revised contact settings (depth within 1% of the analytical solution, full load recovered)
 - Blind predictions of eight published proppant-pack tests show a grain-size-dependent mismatch (R<sup>1.0</sup> scaling in the model vs. R<sup>0.47</sup> measured) that neither mesh refinement nor dilation angle removes; reported as a model limit
 
@@ -37,7 +38,7 @@ At the **University of Wyoming** (advised by Prof. Soheil Saraji), I am developi
 
 The current calculation is solid–solid contact mechanics. It separates deformation under load from residual indentation after unloading. Passing the resulting geometry to a flow solver is a planned one-way coupling step. Two-way coupling, in which fluid pressure changes effective stress and embedment, is a further extension.
 
-**Status:** manuscript _in preparation_ — a dimensionless predictive equation for residual embedment, fitted by nested leave-family-out cross-validation, with its range of validity stated by factor
+**Status:** manuscript completed: _Maximum and residual proppant embedment in non-associated Mohr–Coulomb rock: dimensionless equations from finite-volume simulations, compared with Montney indentation tests_ (with Soheil Saraji), to be submitted to the _International Journal of Rock Mechanics and Mining Sciences_. Planned next: passing the embedment-deformed fracture geometry into a single-phase flow calculation, and trying a DEM coupling for the proppant pack. A follow-up study, _Experimental validation of grain-scale proppant embedment under displacement-controlled indentation_, extends the solver with a creep model and uses measured P–h loading curves to constrain the rock parameters and test the model directly against experiment across proppant size and closure stress.
 
 **Tools:** solids4Foam · OpenFOAM-2212 · ParaView · Ubuntu/VirtualBox
 

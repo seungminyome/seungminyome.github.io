@@ -30,7 +30,7 @@ At **KAIST** (Graduate School of Mechanical Engineering, advised by Prof. Yeunwo
 
 ## How it actually happened
 
-This was the first project I carried on my own — a government-funded research task assigned to me as the sole investigator. There was almost nothing to call a reference. What I had was a single paper, a verbal description of something a senior researcher had mentioned in passing: that without the film, a nonlinear cavity forms at a certain point in the flow. Apparently the same physics is relevant to icebreaker design. That was the full briefing.
+This was a government-funded study that I worked on with senior lab members. There was almost nothing to call a reference. What I had was a single paper, a verbal description of something a senior researcher had mentioned in passing: that without the film, a nonlinear cavity forms at a certain point in the flow. Apparently the same physics is relevant to icebreaker design. That was the full briefing.
 
 I spent twelve hours a day in the lab for months, sitting with that one reference, trying to understand it. The honest conclusion I reached theoretically was just one thing: there is a lot in fluid mechanics that has not been figured out yet. I felt the wall. And standing in front of it, something ignited rather than went cold. I wanted to know what was on the other side.
 
