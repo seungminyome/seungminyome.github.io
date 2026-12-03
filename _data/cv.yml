@@ -41,10 +41,9 @@ cv:
         start_date: 2025
         end_date: present
         highlights:
-          - "Built an axisymmetric finite-volume model (OpenFOAM + solids4Foam) of a spherical proppant grain loaded into and unloaded from Mohr–Coulomb rock, with strength and stiffness taken from published Montney siltstone triaxial data, an assumed dilation angle, and nothing fitted to indentation measurements"
+          - "Built an axisymmetric finite-volume model (OpenFOAM + solids4Foam) of a spherical proppant grain pressed into and released from Mohr–Coulomb rock, using published rock test data with nothing fitted to indentation data"
           - "From 551 simulations on UW’s MedicineBow cluster, used the 393 that met preset acceptance criteria to fit dimensionless equations for the depth under load and the residual depth after unloading, then compared them against published Brinell and instrumented-indentation tests"
           - "Traced the mesh dependence of the residual depth to the missing length scale of the shear band in non-associated plasticity, added a nonlocal regularization to the solids4Foam plasticity source (C++), and measured the mesh dependence that remains"
-          - "Planned next: passing the embedment-deformed fracture geometry into a single-phase flow calculation; also trying a DEM coupling for the proppant pack"
 
       - company: Korea Advanced Institute of Science and Technology (KAIST) — Graduate School of Mechanical Engineering
         position: Full-time Research Assistant
@@ -99,8 +98,8 @@ cv:
         authors:
           - "Seungmin Yome"
           - "Soheil Saraji"
-        publisher: "Research in progress"
-        summary: "Seungmin Yome, Soheil Saraji. Extends the solver with a creep model and substantial modifications to the solids4Foam source; measured P–h loading curves are used to constrain the rock constitutive parameters and to test the model directly against experiment across proppant size and closure stress."
+        publisher: "Manuscript in preparation"
+        summary: "Seungmin Yome, Soheil Saraji."
 
     Skills:
       - name: Simulation & CAE
