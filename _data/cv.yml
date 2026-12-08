@@ -11,6 +11,12 @@ cv:
       username: 0009-0001-7191-1245
 
   sections:
+    Research Interests:
+      - bullet: "**Physics-based computational modeling, scientific machine learning, and inverse problems, with a focus on when simulations and learned models can be trusted**"
+      - bullet: "Finite-volume methods for nonlinear solid mechanics and contact problems"
+      - bullet: "Reliability of learned priors in computational imaging"
+      - bullet: "Coupling numerical solvers with machine learning during the simulation"
+
     Education:
       - institution: University of Wyoming
         location: Laramie, WY, USA
@@ -41,10 +47,30 @@ cv:
         start_date: 2025
         end_date: present
         highlights:
-          - "Built an axisymmetric finite-volume model (OpenFOAM + solids4Foam) of a spherical proppant grain loaded into and unloaded from Mohr–Coulomb rock, with strength and stiffness taken from published Montney siltstone triaxial data, an assumed dilation angle, and nothing fitted to indentation measurements"
+          - "Built an axisymmetric finite-volume model (OpenFOAM + solids4Foam) of a spherical proppant grain pressed into and released from Mohr–Coulomb rock, using published rock test data with nothing fitted to indentation data"
           - "From 551 simulations on UW’s MedicineBow cluster, used the 393 that met preset acceptance criteria to fit dimensionless equations for the depth under load and the residual depth after unloading, then compared them against published Brinell and instrumented-indentation tests"
           - "Traced the mesh dependence of the residual depth to the missing length scale of the shear band in non-associated plasticity, added a nonlocal regularization to the solids4Foam plasticity source (C++), and measured the mesh dependence that remains"
-          - "Planned next: passing the embedment-deformed fracture geometry into a single-phase flow calculation; also trying a DEM coupling for the proppant pack"
+
+      - company: "Remote research project proposed by Prof. George Barbastathis, Dept. of Mechanical Engineering, Massachusetts Institute of Technology (MIT)"
+        position: Learned Priors in Few-View X-ray Tomography of Integrated Circuits
+        start_date: 2026
+        end_date: 2026
+        highlights:
+          - "Designed a test that measures how often a learned prior draws structures the scan cannot see (hallucinations)"
+          - "Built the pipeline in PyTorch and the ASTRA Toolbox: synthetic 2D/3D circuits (CircuitFaker rules), Poisson-noise projections at three to eleven views, and cross-sections from open X-ray laminography data of a real chip; ran on UW’s MedicineBow cluster with Slurm job arrays"
+          - "Derived a Hotelling-observer prediction of this hallucination rate from the scan and the training circuits alone and recorded it before training; across 39 synthetic conditions it matched a U-Net within 2.2 percentage points on average"
+          - "Compared SIRT, a U-Net, a PGAN re-implementation, and diffusion posterior samplers (DM4CT); on chip cross-sections a sampler that passed sharpness and data-consistency checks followed wrong markers in 59% of such zones, against 34% for a reference posterior sampler"
+          - "Sole-author manuscript under review at *IEEE Transactions on Computational Imaging*"
+
+      - company: "Remote research project proposed by and conducted in consultation with Prof. Romit Maulik (original developer of PythonFOAM), School of Mechanical Engineering, Purdue University"
+        position: In-situ LLM Interpretation of Running CFD Simulations
+        start_date: 2026
+        end_date: present
+        highlights:
+          - "Extended the C++ solver and embedded Python layer of PythonFOAM so that a local multimodal LLM reads and interprets residuals and flow-field images during the run"
+          - "Asynchronous design keeps the solver running while the model responds; runs under MPI parallelization, with unit tests and CI"
+          - "Found a memory-aliasing bug in the original code that corrupted POD modes, fixed it across four solvers, and added verification against pimpleFoam; accepted into the upstream argonne-lcf/PythonFOAM repository"
+          - "LLM coupling accepted into the upstream repository as an experimental branch"
 
       - company: Korea Advanced Institute of Science and Technology (KAIST) — Graduate School of Mechanical Engineering
         position: Full-time Research Assistant
@@ -78,12 +104,17 @@ cv:
           - "Autoencoder-based anomaly detection for ultrasonic inspection of ship structures (MATLAB, Python), trained on signals from sound structure only; one of the flagged anomalies turned out to be a weld fatigue crack"
 
     Publications:
-      - title: "Does the bedding-perpendicular modulus predict the static Young’s modulus anisotropy of shale? A test of published power-law correlations on 78 sample pairs from 18 formations"
+      - title: "Evaluation of power-law correlations for the static Young’s modulus anisotropy of shale across 23 formations"
         authors:
           - "Seungmin Yome*†"
           - "Yejin Yome*"
-        publisher: "Under review at Geoenergy Science and Engineering (Elsevier)"
+        publisher: "Under review at Rock Mechanics and Rock Engineering (Springer)"
         summary: "Seungmin Yome\\*†, Yejin Yome\\*. \\*Equal contribution (co-first authors); †corresponding author."
+      - title: "How often does a learned prior draw what the scan cannot see? A planted null-space test for limited-angle X-ray tomography of integrated circuits"
+        authors:
+          - "Seungmin Yome"
+        publisher: "Under review at IEEE Transactions on Computational Imaging"
+        summary: "Seungmin Yome."
       - title: "Maximum and residual proppant embedment in non-associated Mohr–Coulomb rock: dimensionless equations from finite-volume simulations, compared with Montney indentation tests"
         authors:
           - "Seungmin Yome"
@@ -99,8 +130,8 @@ cv:
         authors:
           - "Seungmin Yome"
           - "Soheil Saraji"
-        publisher: "Research in progress"
-        summary: "Seungmin Yome, Soheil Saraji. Extends the solver with a creep model and substantial modifications to the solids4Foam source; measured P–h loading curves are used to constrain the rock constitutive parameters and to test the model directly against experiment across proppant size and closure stress."
+        publisher: "Manuscript in preparation"
+        summary: "Seungmin Yome, Soheil Saraji."
 
     Skills:
       - name: Simulation & CAE
@@ -108,6 +139,11 @@ cv:
         keywords: "solids4Foam, OpenFOAM, ANSYS Fluent, ABAQUS, STAR-CCM+, ParaView"
         label: Simulation & CAE
         details: "solids4Foam, OpenFOAM, ANSYS Fluent, ABAQUS, STAR-CCM+, ParaView"
+      - name: Imaging & Inverse
+        icon: fa-solid fa-image
+        keywords: "tomographic reconstruction (SIRT, ASTRA Toolbox), learned priors and diffusion posterior sampling, model observers (Hotelling)"
+        label: Imaging & Inverse
+        details: "tomographic reconstruction (SIRT, ASTRA Toolbox), learned priors and diffusion posterior sampling, model observers (Hotelling)"
       - name: Programming
         icon: fa-solid fa-code
         keywords: "Python, C++, MATLAB, LaTeX"
