@@ -104,11 +104,11 @@ cv:
           - "Autoencoder-based anomaly detection for ultrasonic inspection of ship structures (MATLAB, Python), trained on signals from sound structure only; one of the flagged anomalies turned out to be a weld fatigue crack"
 
     Publications:
-      - title: "Does the bedding-perpendicular modulus predict the static Young’s modulus anisotropy of shale? A test of published power-law correlations on 78 sample pairs from 18 formations"
+      - title: "Evaluation of power-law correlations for the static Young’s modulus anisotropy of shale across 23 formations"
         authors:
           - "Seungmin Yome*†"
           - "Yejin Yome*"
-        publisher: "Under review at Geoenergy Science and Engineering (Elsevier)"
+        publisher: "Under review at Rock Mechanics and Rock Engineering (Springer)"
         summary: "Seungmin Yome\\*†, Yejin Yome\\*. \\*Equal contribution (co-first authors); †corresponding author."
       - title: "How often does a learned prior draw what the scan cannot see? A planted null-space test for limited-angle X-ray tomography of integrated circuits"
         authors:
